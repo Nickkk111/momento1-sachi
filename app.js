@@ -3,7 +3,7 @@ const pedirDato =
     ? prompt
     : require("prompt-sync")({ sigint: true });
 
-const USUARIO_CAJERO_CAFE = "caja_cafe_loco"; // cambia "juan" por tu nombre
+const USUARIO_CAJERO_CAFE = "caja_cafe_loco";
 const CLAVE_CAJERO_CAFE = "Espresso#20";
 const MAX_INTENTOS_CAJA = 3;
 const PRECIO_AMERICANO = 4500;
@@ -19,7 +19,6 @@ const calcularCambioCliente = (pago, total) => pago - total;
 const calcularPrecioConDescuento = (valor) =>
   valor - valor * DESCUENTO_FRECUENTE;
 
-// (acierta o agota los intentos)
 function validarAccesoCajaCafe() {
   let intentos = 0;
   let acceso = false;
